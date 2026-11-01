@@ -31,6 +31,12 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
+If Streamlit reports a PyArrow import error such as `numpy.core.multiarray failed to import` or `_ARRAY_API not found`, update PyArrow and Pandas in the same environment used to run Streamlit:
+
+```powershell
+python -m pip install --upgrade "pyarrow>=17" "pandas>=2.2,<3"
+```
+
 TensorFlow installation depends on operating system and hardware. Use the official [TensorFlow install guide](https://www.tensorflow.org/install) if the standard installation does not fit your machine.
 
 ## 2. Train the MobileNetV2 transfer learning model
@@ -98,6 +104,7 @@ rps_classifier/
 
 ## Notes
 
+- mobilenetv2
 - The dataset labels use CIFAR-100's 100 fine categories, in the order recorded in `models/class_names.json`.
 - The official test split is not used for training or model selection.
 - Model confidence is not a guarantee of correctness, especially for images outside CIFAR-100's image style and categories.

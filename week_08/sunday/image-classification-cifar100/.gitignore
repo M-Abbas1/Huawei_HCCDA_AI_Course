@@ -1,4 +1,5 @@
 .venv/
+.vscode/
 __pycache__/
 *.py[cod]
 .streamlit/
@@ -7,3 +8,4 @@ datasets/*
 models/*.keras
 models/*.json
 models/*.weights.h5
+*.pdf
