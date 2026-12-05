@@ -1,12 +1,37 @@
-.vscode
-*.pptx
-*.venv
-.venv
-*__pycache__
-*rps
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter and interactive tools
+.ipynb_checkpoints/
+.ipython/
+.streamlit/secrets.toml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Large generated Rock-Paper-Scissors dataset archives
 *rps.zip
+*rps/
+
+# Course files intentionally kept local
+*.pptx
 week_08/midterm_exam_50_mcqs.docx
 week_08/midterm_exam_ai.docx
 week_08/saturday/teaching_plan.md
 week_08/sunday/teaching_plan.md
-*rps/
